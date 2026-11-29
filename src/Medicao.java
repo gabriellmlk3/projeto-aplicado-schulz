@@ -38,9 +38,9 @@ public class Medicao {
 
     public void calcular() {
         valorObtido = (medida1 + medida2) / 2;
-        erro = Math.abs(valorObtido - valorNominal);
+        erro = valorObtido - valorNominal;
 
-        double limiteInferior = valorNominal + toleranciaMenos;
+        double limiteInferior = valorNominal - Math.abs(toleranciaMenos);
         double limiteSuperior = valorNominal + toleranciaMais;
 
         if (valorObtido >= limiteInferior && valorObtido <= limiteSuperior) {
@@ -48,12 +48,6 @@ public class Medicao {
         } else {
             status = "REPROVADO";
         }
-    }
-
-    public void setMedidas(double medida1, double medida2) {
-        this.medida1 = medida1;
-        this.medida2 = medida2;
-        calcular();
     }
 
     public int getId() {

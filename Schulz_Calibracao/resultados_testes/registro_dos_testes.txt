@@ -1,0 +1,74 @@
+Registro dos testes - Schulz_Calibracao.jar - 29/11/2026 20:48
+
+=== Registro MMC.xlsx (setor Usinagem I)
+  AVISO RH-24: o plano "703.1208_TESTE" é de teste. Foi usado o código 703.1208.
+  AVISO RH-13 (linha 14): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  AVISO RH-13 (linha 18): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  AVISO RH-13 (linha 25): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  OK: 14 características gravadas no certificado 00001/2026 (8 aprovadas e 6 reprovadas).
+    PLANICIDADE_REF    nom   0.0000  m1 0.0021670  m2 0.0022670  obt 0.0022170  erro 0.0022170  APROVADO
+    ENTRE CENTROS_REF  nom   0.0000  m1 0.0274147  m2 0.0274147  obt 0.0274147  erro 0.0274147  APROVADO
+    62P_DIÂMETRO 1     nom   6.0750  m1 6.0787295  m2 6.0787295  obt 6.0787295  erro 0.0037295  APROVADO
+    62P_POSIÇÃO 1      nom   0.0000  m1 0.4295522  m2 0.4295522  obt 0.4295522  erro 0.4295522  REPROVADO
+    62P_DIÂMETRO 2     nom   6.0750  m1 6.0781314  m2 6.0780314  obt 6.0780814  erro 0.0030814  APROVADO
+    62P_POSIÇÃO 2      nom   0.0000  m1 0.2446114  m2 0.2446114  obt 0.2446114  erro 0.2446114  REPROVADO
+    13P_DIÂMETRO 1     nom  16.9640  m1 16.9684482  m2 16.9684482  obt 16.9684482  erro 0.0044482  APROVADO
+    13P_POSIÇÃO 1      nom   0.0000  m1 0.9590437  m2 0.9590437  obt 0.9590437  erro 0.9590437  REPROVADO
+    13P_DIÂMETRO 2     nom  16.9640  m1 16.9698259  m2 16.9698259  obt 16.9698259  erro 0.0058259  APROVADO
+    13P_POSIÇÃO 2      nom   0.0000  m1 0.2355755  m2 0.2355755  obt 0.2355755  erro 0.2355755  REPROVADO
+    106P_DIÂMETRO 1    nom   6.3450  m1 6.3463135  m2 6.3463135  obt 6.3463135  erro 0.0013135  APROVADO
+    106P_POSIÇÃO 1     nom   0.0000  m1 0.1326897  m2 0.1316897  obt 0.1321897  erro 0.1321897  REPROVADO
+    106P_DIÂMETRO 2    nom   6.3450  m1 6.3485617  m2 6.3485617  obt 6.3485617  erro 0.0035617  APROVADO
+    106P_POSIÇÃO 2     nom   0.0000  m1 0.8677580  m2 0.8677580  obt 0.8677580  erro 0.8677580  REPROVADO
+  certificado: resultados_testes/certificado_00001-2026.txt: REPROVADO
+=== teste_aprovado.xlsx (setor Usinagem I)
+  AVISO RH-24: o plano "703.1208_TESTE" é de teste. Foi usado o código 703.1208.
+  OK: 14 características gravadas no certificado 00002/2026 (14 aprovadas e 0 reprovadas).
+    PLANICIDADE_REF    nom   0.0000  m1 0.0021670  m2 0.0022670  obt 0.0022170  erro 0.0022170  APROVADO
+    ENTRE CENTROS_REF  nom   0.0000  m1 0.0274147  m2 0.0274147  obt 0.0274147  erro 0.0274147  APROVADO
+    62P_DIÂMETRO 1     nom   6.0750  m1 6.0787295  m2 6.0787295  obt 6.0787295  erro 0.0037295  APROVADO
+    62P_POSIÇÃO 1      nom   0.0000  m1 0.0429552  m2 0.0429552  obt 0.0429552  erro 0.0429552  APROVADO
+    62P_DIÂMETRO 2     nom   6.0750  m1 6.0781314  m2 6.0780314  obt 6.0780814  erro 0.0030814  APROVADO
+    62P_POSIÇÃO 2      nom   0.0000  m1 0.0244611  m2 0.0244611  obt 0.0244611  erro 0.0244611  APROVADO
+    13P_DIÂMETRO 1     nom  16.9640  m1 16.9684482  m2 16.9684482  obt 16.9684482  erro 0.0044482  APROVADO
+    13P_POSIÇÃO 1      nom   0.0000  m1 0.0959044  m2 0.0959044  obt 0.0959044  erro 0.0959044  APROVADO
+    13P_DIÂMETRO 2     nom  16.9640  m1 16.9698259  m2 16.9698259  obt 16.9698259  erro 0.0058259  APROVADO
+    13P_POSIÇÃO 2      nom   0.0000  m1 0.0235576  m2 0.0235576  obt 0.0235576  erro 0.0235576  APROVADO
+    106P_DIÂMETRO 1    nom   6.3450  m1 6.3463135  m2 6.3463135  obt 6.3463135  erro 0.0013135  APROVADO
+    106P_POSIÇÃO 1     nom   0.0000  m1 0.0132690  m2 0.0131690  obt 0.0132190  erro 0.0132190  APROVADO
+    106P_DIÂMETRO 2    nom   6.3450  m1 6.3485617  m2 6.3485617  obt 6.3485617  erro 0.0035617  APROVADO
+    106P_POSIÇÃO 2     nom   0.0000  m1 0.0867758  m2 0.0867758  obt 0.0867758  erro 0.0867758  APROVADO
+  certificado: resultados_testes/certificado_00002-2026.txt: APROVADO
+=== teste_saneamento.xlsx (setor Montagem)
+  AVISO RH-24: o plano "703.1208_TESTE" é de teste. Foi usado o código 703.1208.
+  AVISO RH-13 (linha 14): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  AVISO RH-13 (linha 18): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  AVISO RH-09: a tolerância inferior de 13P_DIÂMETRO 1 veio positiva e foi usada como negativa.
+  REJEITADA RH-04: 13P_POSIÇÃO 2 tem campo vazio ou inválido (linhas 23 e 38).
+  AVISO RH-13 (linha 25): a coluna Deviation não bate com Actual - Nominal. O erro foi recalculado.
+  OK: 13 características gravadas no certificado 00003/2026 (8 aprovadas e 5 reprovadas).
+    PLANICIDADE_REF    nom   0.0000  m1 0.0021670  m2 0.0022670  obt 0.0022170  erro 0.0022170  APROVADO
+    ENTRE CENTROS_REF  nom   0.0000  m1 0.0274147  m2 0.0274147  obt 0.0274147  erro 0.0274147  APROVADO
+    62P_DIÂMETRO 1     nom   6.0750  m1 6.0787295  m2 6.0787295  obt 6.0787295  erro 0.0037295  APROVADO
+    62P_POSIÇÃO 1      nom   0.0000  m1 0.4295522  m2 0.4295522  obt 0.4295522  erro 0.4295522  REPROVADO
+    62P_DIÂMETRO 2     nom   6.0750  m1 6.0781314  m2 6.0780314  obt 6.0780814  erro 0.0030814  APROVADO
+    62P_POSIÇÃO 2      nom   0.0000  m1 0.2446114  m2 0.2446114  obt 0.2446114  erro 0.2446114  REPROVADO
+    13P_DIÂMETRO 1     nom  16.9640  m1 16.9684482  m2 16.9684482  obt 16.9684482  erro 0.0044482  APROVADO
+    13P_POSIÇÃO 1      nom   0.0000  m1 0.9590437  m2 0.9590437  obt 0.9590437  erro 0.9590437  REPROVADO
+    13P_DIÂMETRO 2     nom  16.9640  m1 16.9698259  m2 16.9698259  obt 16.9698259  erro 0.0058259  APROVADO
+    106P_DIÂMETRO 1    nom   6.3450  m1 6.3463135  m2 6.3463135  obt 6.3463135  erro 0.0013135  APROVADO
+    106P_POSIÇÃO 1     nom   0.0000  m1 0.1326897  m2 0.1316897  obt 0.1321897  erro 0.1321897  REPROVADO
+    106P_DIÂMETRO 2    nom   6.3450  m1 6.3485617  m2 6.3485617  obt 6.3485617  erro 0.0035617  APROVADO
+    106P_POSIÇÃO 2     nom   0.0000  m1 0.8677580  m2 0.8677580  obt 0.8677580  erro 0.8677580  REPROVADO
+  certificado: resultados_testes/certificado_00003-2026.txt: REPROVADO
+=== teste_equipamento_nao_cadastrado.xlsx (setor Usinagem I)
+  AVISO RH-24: o plano "999.0001_TESTE" é de teste. Foi usado o código 999.0001.
+  ERRO RH-25: o equipamento 999.0001 não está cadastrado. Lote rejeitado.
+=== teste_metrologista_nao_cadastrado.xlsx (setor Usinagem I)
+  AVISO RH-24: o plano "703.1208_TESTE" é de teste. Foi usado o código 703.1208.
+  ERRO RH-22: o metrologista "Fulano de Tal" não está cadastrado. Lote rejeitado.
+=== Registro MMC.xlsx (setor Usinagem I)
+  AVISO RH-24: o plano "703.1208_TESTE" é de teste. Foi usado o código 703.1208.
+  ERRO RH-30: este relatório já foi importado no certificado 00001/2026. Nada foi gravado.
+=== teste_layout_errado.xlsx (setor Usinagem I)
+  ERRO: não foi possível ler a planilha: a planilha não tem a aba Report.

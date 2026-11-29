@@ -1,0 +1,48 @@
+==========================================================================================
+SCHULZ METROLOGIA
+CERTIFICADO DE CALIBRAÇÃO
+==========================================================================================
+Certificado nº: 00001/2026
+Data de emissão: 29/11/2026
+Solicitante: Usinagem I
+
+1. INSTRUMENTO CALIBRADO
+Denominação: Dispositivo de controle
+Código: 703.1208
+Fabricante: Não consta
+
+2. PADRÃO UTILIZADO
+Máquina de medição por coordenadas 500.008
+
+3. PROCEDIMENTO
+Calibração de dispositivo de controle, ITL-0026 (revisão 2).
+O resultado é a média de duas medições feitas na MMC, referenciado a 20 °C.
+Data da calibração: 13/08/2026 às 16:16
+
+4. RESULTADOS (mm)
+Parâmetro              Nominal    Tol +    Tol -    Obtido     Erro  Conformidade
+PLANICIDADE_REF         0,0000   0,0500   0,0000    0,0022   0,0022  APROVADO
+ENTRE CENTROS_REF       0,0000   0,0400   0,0000    0,0274   0,0274  APROVADO
+62P_DIÂMETRO 1          6,0750   0,0100  -0,0100    6,0787   0,0037  APROVADO
+62P_POSIÇÃO 1           0,0000   0,1000   0,0000    0,4296   0,4296  REPROVADO
+62P_DIÂMETRO 2          6,0750   0,0100  -0,0100    6,0781   0,0031  APROVADO
+62P_POSIÇÃO 2           0,0000   0,1000   0,0000    0,2446   0,2446  REPROVADO
+13P_DIÂMETRO 1         16,9640   0,0100  -0,0100   16,9684   0,0044  APROVADO
+13P_POSIÇÃO 1           0,0000   0,1000   0,0000    0,9590   0,9590  REPROVADO
+13P_DIÂMETRO 2         16,9640   0,0100  -0,0100   16,9698   0,0058  APROVADO
+13P_POSIÇÃO 2           0,0000   0,1000   0,0000    0,2356   0,2356  REPROVADO
+106P_DIÂMETRO 1         6,3450   0,0100  -0,0100    6,3463   0,0013  APROVADO
+106P_POSIÇÃO 1          0,0000   0,1000   0,0000    0,1322   0,1322  REPROVADO
+106P_DIÂMETRO 2         6,3450   0,0100  -0,0100    6,3486   0,0036  APROVADO
+106P_POSIÇÃO 2          0,0000   0,1000   0,0000    0,8678   0,8678  REPROVADO
+
+5. INCERTEZA DE MEDIÇÃO
+0,002 mm (k = 2,23)
+
+6. RESULTADO DA CALIBRAÇÃO
+REPROVADO: 8 de 14 parâmetros dentro da tolerância
+
+Técnico executante: José Alcides Rosa Junior
+
+______________________________
+Signatário autorizado
